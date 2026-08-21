@@ -64,9 +64,8 @@ docker ps
 
 The running containers are verified to ensure that the SOAR environment is operational before configuring and executing the security playbook.
 
-**Insert Screenshot 1 here:**
+<img width="1919" height="1015" alt="01_shuffle_dashboard png" src="https://github.com/user-attachments/assets/f6b80ea6-d988-4448-9590-dd0575dd50c8" />
 
-`01_shuffle_dashboard.png`
 
 ---
 
@@ -101,9 +100,8 @@ The second phase focuses on creating and configuring the automated **SOAR playbo
 
 The configured workflow nodes automate the individual stages of the incident-response process and pass the required information between each stage.
 
-**Insert Screenshot 2 here:**
+<img width="1867" height="1031" alt="02_soar_workflow_nodes png (2)" src="https://github.com/user-attachments/assets/5b9f3d67-dc88-430d-b32e-278546e6397c" />
 
-`02_soar_workflow_nodes.png`
 
 ---
 
@@ -124,9 +122,8 @@ The returned JSON response can contain:
 
 The SOAR workflow processes the returned JSON response and uses the resulting threat intelligence information for the subsequent SOC notification and response stages.
 
-**Insert Screenshot 3 here:**
+<img width="1855" height="984" alt="03_soar_execution_result png" src="https://github.com/user-attachments/assets/0c993f0f-fa4a-4abe-8809-d0321abd124b" />
 
-`03_soar_execution_result.png`
 
 ---
 
@@ -149,9 +146,8 @@ Containment Status
 
 The automated notification eliminates the requirement for a security analyst to manually monitor every individual stage of the investigation.
 
-**Insert Screenshot 4 here:**
+<img width="1853" height="1034" alt="04_soar_notification_alert png" src="https://github.com/user-attachments/assets/8ab3f221-e879-4ea5-8942-0c1fdac0722b" />
 
-`04_soar_notification_alert.png`
 
 ---
 
@@ -184,9 +180,8 @@ The malicious IP indicator is passed to the containment stage, where an **iptabl
 
 The workflow records the result of the containment action so that the SOC can verify the successful execution of the automated response.
 
-**Insert Screenshot 5 here:**
+<img width="1852" height="995" alt="05_containment_mitigation_action png" src="https://github.com/user-attachments/assets/d02e5fe6-af26-4ca5-8148-350baad6b130" />
 
-`05_containment_mitigation_action.png`
 
 ---
 

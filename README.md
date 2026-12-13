@@ -1,6 +1,7 @@
 # automated-soc-threat-intel-soar
 # Enterprise Automated SOC Threat Intelligence & Active Incident Response Pipeline
 
+
 ![Shuffle SOAR](https://img.shields.io/badge/SOAR-Shuffle_Cloud-orange?style=for-the-badge)
 ![VirusTotal API](https://img.shields.io/badge/Intel-VirusTotal_v3-blue?style=for-the-badge)
 ![Cowrie Honeypot](https://img.shields.io/badge/Sensor-Cowrie_Honeypot-green?style=for-the-badge)
@@ -141,6 +142,7 @@ Action Required: Review honeypot brute-force logs and consider perimeter block.
 <img width="1853" height="1034" alt="04_soar_notification_alert png" src="https://github.com/user-attachments/assets/d9dccadd-294f-440e-abf1-31aa33f53ebd" />
 
 
+> **Playbook Safeguard & Decision Logic:** In production SOAR workflows, automated containment (`iptables DROP`) is gated behind a conditional malicious-score check (e.g., `malicious_votes >= 3` from VirusTotal) and a trusted internal IP allowlist (`10.0.0.0/8`, `192.168.0.0/16`) to prevent accidental self-lockout or business disruption.
 
 ---
 
